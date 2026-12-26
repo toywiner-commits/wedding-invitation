@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>송병지 ♡ 한은혜 결혼식에 초대합니다</title>
+<meta property="og:title" content="송병지 ♡ 한은혜의 모바일 청첩장" />
+<meta property="og:description" content="2026년 12월 31일 목요일 오전 11시 30분 · 세인트컨벤션웨딩 (강릉)" />
+<meta property="og:image" content="https://mcard2.bojagicard.com/ecard/photo/2/2oxco1w3/da36b6c9ad2079aa36477219e55b1d12.jpg" />
+<meta property="og:image:width" content="800" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Song+Myung&family=EB+Garamond:ital@0;1&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#EDEFEA;
+    --paper-2:#F9F8F3;
+    --ink:#1F332B;
+    --pine:#3C5A4C;
+    --pine-dim:#5D786C;
+    --ember:#A5572E;
+    --gold:#B8996B;
+    --mist:#D8DFD9;
+    --line:#C9CFC5;
+    --radius:18px;
+    --maxw:460px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--mist);
+    color:var(--ink);
+    font-family:'Noto Sans KR', sans-serif;
+    font-weight:300;
+    line-height:1.7;
+    -webkit-text-size-adjust:100%;
+  }
+  .frame{
+    max-width:var(--maxw);
+    margin:0 auto;
+    background:var(--paper);
+    min-height:100vh;
+    box-shadow:0 0 60px rgba(31,51,43,0.25);
+    overflow:hidden;
+    position:relative;
+  }
+  .display{ font-family:'Song Myung', serif; }
+  .num{ font-family:'EB Garamond', serif; }
+
+  /* divider */
+  .sprig{
+    display:flex; align-items:center; justify-content:center;
+    gap:10px; margin:0 auto; padding:38px 0 30px;
+    color:var(--gold);
+  }
+  .sprig svg{ width:120px; height:16px; }
+  .sprig::before,.sprig::after{ content:''; }
+
+  section{ padding:0 28px; }
+  .section-eyebrow{
+    font-size:11px; letter-spacing:.32em; text-transform:uppercase;
+    color:var(--pine-dim); text-align:center; margin-bottom:10px;
+  }
+  .section-title{
+    font-family:'Song Myung', serif; font-size:24px; text-align:center;
+    color:var(--ink); margin:0 0 6px;
+  }
+
+  /* HERO */
+  .hero{
+    position:relative; height:640px; padding:0;
+    display:flex; flex-direction:column; justify-content:flex-end;
+    background:#0f1a15;
+  }
+  .hero img{
+    position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+    opacity:.92;
+  }
+  .hero::after{
+    content:''; position:absolute; inset:0;
+    background:linear-gradient(180deg, rgba(15,26,21,0.05) 0%, rgba(15,26,21,0.15) 45%, rgba(15,26,21,0.86) 100%);
+  }
+  .hero-content{ position:relative; z-index:2; color:#F6F4EC; padding:0 30px 40px; text-align:center; }
+  .hero-eyebrow{ font-size:11px; letter-spacing:.4em; text-transform:uppercase; opacity:.85; margin-bottom:18px; }
+  .hero-names{ font-family:'Song Myung', serif; font-size:34px; line-height:1.5; }
+  .hero-amp{ color:var(--gold); font-size:22px; margin:0 10px; }
+  .hero-date{ margin-top:18px; font-family:'EB Garamond', serif; font-size:18px; letter-spacing:.08em; opacity:.92; }
+
+  /* GREETING */
+  .greeting-text{ text-align:center; font-size:15.5px; color:#3a463f; margin-bottom:34px; }
+  .family-table{ width:100%; border-collapse:collapse; font-size:14.5px; }
+  .family-table td{ padding:10px 4px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .family-side-label{ font-size:11px; letter-spacing:.2em; color:var(--pine-dim); padding-bottom:4px; }
+  .family-parent{ color:#586a60; }
+  .family-self{ font-weight:600; font-size:16px; color:var(--ink); }
+
+  /* CALENDAR */
+  .cal-wrap{
+    background:var(--paper-2); border:1px solid var(--line); border-radius:var(--radius);
+    padding:26px 20px; margin-bottom:8px;
+  }
+  .cal-when{ text-align:center; margin-bottom:20px; }
+  .cal-when .day{ font-family:'EB Garamond', serif; font-size:15px; color:var(--pine-dim); }
+  .cal-when .time{ font-size:22px; font-weight:500; margin-top:4px; }
+  .dday{ text-align:center; font-size:13px; color:var(--ember); margin-top:8px; letter-spacing:.05em; }
+  table.mini-cal{ width:100%; border-collapse:collapse; font-size:12.5px; margin-top:18px; }
+  table.mini-cal caption{ font-family:'EB Garamond', serif; font-size:14px; color:var(--pine-dim); padding-bottom:10px; }
+  table.mini-cal th{ color:var(--pine-dim); font-weight:400; padding:6px 0; }
+  table.mini-cal td{ text-align:center; padding:7px 0; color:#7c887f; }
+  table.mini-cal td.dday-cell{
+    position:relative; color:#fff; font-weight:600;
+  }
+  table.mini-cal td.dday-cell span{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:26px; height:26px; border-radius:50%; background:var(--ember);
+  }
+
+  /* GALLERY */
+  .gallery-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:8px;
+  }
+  .gallery-grid img{ width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:6px; cursor:pointer; }
+  #lightbox{
+    display:none; position:fixed; inset:0; background:rgba(15,20,17,0.94); z-index:999;
+    align-items:center; justify-content:center; flex-direction:column;
+  }
+  #lightbox.open{ display:flex; }
+  #lightbox img{ max-width:92vw; max-height:78vh; object-fit:contain; border-radius:4px; }
+  #lightbox .lb-nav{ display:flex; gap:40px; margin-top:22px; color:#F6F4EC; font-size:13px; letter-spacing:.1em; }
+  #lightbox .lb-nav span{ cursor:pointer; padding:6px 14px; border:1px solid rgba(246,244,236,.4); border-radius:20px; }
+  #lightbox .lb-close{ position:absolute; top:20px; right:22px; color:#F6F4EC; font-size:22px; cursor:pointer; }
+
+  /* VENUE */
+  .venue-name{ text-align:center; font-size:19px; font-weight:600; margin-top:2px; }
+  .venue-addr{ text-align:center; font-size:13.5px; color:#5c6a61; margin-top:4px; }
+  .map-embed{ width:100%; height:210px; border:0; border-radius:var(--radius); margin-top:16px; filter:grayscale(15%); }
+  .map-btn-row{ display:flex; gap:8px; margin-top:12px; }
+  .map-btn{
+    flex:1; text-align:center; padding:11px 6px; font-size:13px; border-radius:10px;
+    border:1px solid var(--pine); color:var(--pine); text-decoration:none; background:var(--paper-2);
+  }
+  .transport-note{ font-size:13px; color:#5c6a61; margin-top:16px; padding:14px; background:var(--paper-2); border-radius:12px; border:1px dashed var(--line); }
+
+  /* BANK */
+  .bank-card{
+    background:var(--paper-2); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-bottom:12px;
+  }
+  .bank-head{ display:flex; justify-content:space-between; align-items:center; cursor:pointer; }
+  .bank-side{ font-size:11px; letter-spacing:.15em; color:var(--pine-dim); }
+  .bank-name{ font-size:15px; font-weight:600; margin-top:2px; }
+  .bank-toggle{ font-size:12px; color:var(--pine-dim); }
+  .bank-detail{ display:none; margin-top:12px; padding-top:12px; border-top:1px solid var(--line); }
+  .bank-detail.open{ display:block; }
+  .bank-num-row{ display:flex; justify-content:space-between; align-items:center; font-size:14px; }
+  .copy-btn{
+    font-size:12px; padding:6px 12px; border-radius:16px; border:1px solid var(--pine); color:var(--pine);
+    background:transparent; cursor:pointer;
+  }
+  .copy-btn.copied{ background:var(--pine); color:#fff; }
+
+  /* FORM */
+  form{ margin-top:6px; }
+  .field{ margin-bottom:16px; }
+  .field label{ display:block; font-size:13px; color:var(--pine-dim); margin-bottom:6px; }
+  .field label.required::after{ content:' *'; color:var(--ember); }
+  .field input[type=text], .field select, .field textarea{
+    width:100%; padding:12px 12px; border:1px solid var(--line); border-radius:10px;
+    background:var(--paper-2); font-size:14.5px; font-family:inherit; color:var(--ink);
+  }
+  .field textarea{ min-height:70px; resize:vertical; }
+  .seg{ display:flex; gap:8px; }
+  .seg button{
+    flex:1; padding:12px 6px; border-radius:10px; border:1px solid var(--line);
+    background:var(--paper-2); font-size:14px; color:var(--ink); cursor:pointer; font-family:inherit;
+  }
+  .seg button.active{ background:var(--pine); color:#fff; border-color:var(--pine); }
+  .hint{ font-size:12px; color:#7c887f; margin-top:6px; }
+  .hidden{ display:none !important; }
+  .subblock{ padding:14px; background:var(--paper-2); border-radius:12px; border:1px solid var(--line); margin-top:6px; }
+  .subblock-title{ font-size:12.5px; color:var(--pine-dim); letter-spacing:.06em; margin-bottom:12px; }
+  label.chk{ display:flex; align-items:flex-start; gap:8px; font-size:12.5px; color:#5c6a61; }
+  label.chk input{ margin-top:3px; }
+  .submit-btn{
+    width:100%; padding:16px; margin-top:8px; background:var(--pine); color:#fff; border:0;
+    border-radius:12px; font-size:15.5px; letter-spacing:.05em; cursor:pointer; font-family:inherit;
+  }
+  .submit-btn:disabled{ opacity:.5; }
+  #formMsg{ text-align:center; font-size:13px; margin-top:12px; min-height:18px; }
+
+  footer{ text-align:center; padding:50px 28px 60px; color:var(--pine-dim); font-size:12px; letter-spacing:.05em; }
+  footer .thanks{ font-family:'Song Myung', serif; font-size:17px; color:var(--ink); margin-bottom:10px; }
+</style>
+</head>
+<body>
+<div class="frame">
+
+  <!-- HERO -->
+  <div class="hero">
+    <img src="https://mcard2.bojagicard.com/ecard/photo/2/2oxco1w3/da36b6c9ad2079aa36477219e55b1d12.jpg" alt="송병지 한은혜 웨딩 사진" />
+    <div class="hero-content">
+      <div class="hero-eyebrow">WEDDING INVITATION · 강릉</div>
+      <div class="hero-names">송병지<span class="hero-amp">♡</span>한은혜</div>
+      <div class="hero-date num">2026. 12. 31 THU &nbsp;11:30 AM</div>
+    </div>
+  </div>
+
+  <!-- GREETING -->
+  <section id="greeting" style="padding-top:6px;">
+    <div class="sprig">
+      <svg viewBox="0 0 120 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="8" x2="120" y2="8" stroke="currentColor" stroke-width="0.6"/>
+        <path d="M60 8 L54 2 M60 8 L54 14 M60 8 L66 2 M60 8 L66 14" stroke="currentColor" stroke-width="0.7" stroke-linecap="round"/>
+        <circle cx="60" cy="8" r="1.6" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="section-eyebrow">Invitation</div>
+    <div class="section-title">결혼합니다</div>
+    <p class="greeting-text">
+      두 사람이 사랑으로 만나<br/>
+      진실과 이해로써 하나를 이루려 합니다.<br/>
+      이 두 사람을 지성으로 아끼고 돌봐주신<br/>
+      여러 어른과 친지분들을 모시고 서약을 맺고자 하오니<br/>
+      바쁘신 가운데 두 사람의 장래를<br/>
+      가까이에서 축복해 주시면 고맙겠습니다.
+    </p>
+
+    <table class="family-table">
+      <tr>
+        <td style="width:50%;">
+          <div class="family-side-label">신랑측</div>
+          <div class="family-parent">송영식 · 최금명 의 장남</div>
+          <div class="family-self">송병지</div>
+        </td>
+        <td style="width:50%;">
+          <div class="family-side-label">신부측</div>
+          <div class="family-parent">한상설 · 문영숙 의 장녀</div>
+          <div class="family-self">한은혜</div>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- CALENDAR -->
+  <section id="calendar" style="padding-top:38px;">
+    <div class="section-eyebrow">Date</div>
+    <div class="section-title">예식 안내</div>
+    <div class="cal-wrap">
+      <div class="cal-when">
+        <div class="day num">2026 · 12 · 31 &nbsp;THURSDAY</div>
+        <div class="time">오전 11시 30분</div>
+        <div class="dday" id="ddayText"></div>
+      </div>
+      <table class="mini-cal">
+        <caption class="num">DECEMBER 2026</caption>
+        <tr><th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th></tr>
+        <tr><td></td><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+        <tr><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+        <tr><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td></tr>
+        <tr><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td></tr>
+        <tr><td>27</td><td>28</td><td>29</td><td>30</td><td class="dday-cell"><span>31</span></td><td></td><td></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" style="padding-top:38px;">
+    <div class="section-eyebrow">Gallery</div>
+    <div class="section-title">함께한 순간</div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </section>
+
+  <div id="lightbox">
+    <span class="lb-close" id="lbClose">✕</span>
+    <img id="lbImg" src="" alt="" />
+    <div class="lb-nav"><span id="lbPrev">이전</span><span id="lbNext">다음</span></div>
+  </div>
+
+  <!-- VENUE -->
+  <section id="venue" style="padding-top:38px;">
+    <div class="section-eyebrow">Location</div>
+    <div class="section-title">오시는 길</div>
+    <div class="venue-name">세인트컨벤션웨딩</div>
+    <div class="venue-addr">강원특별자치도 강릉시 공항길127번길 19</div>
+    <iframe class="map-embed" loading="lazy"
+      src="https://maps.google.com/maps?q=%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EA%B0%95%EB%A6%89%EC%8B%9C%20%EA%B3%B5%ED%95%AD%EA%B8%B8127%EB%B2%88%EA%B8%B8%2019&t=&z=15&ie=UTF8&iwloc=&output=embed">
+    </iframe>
+    <div class="map-btn-row">
+      <a class="map-btn" target="_blank" href="https://map.kakao.com/link/search/%EC%84%B8%EC%9D%B8%ED%8A%B8%EC%BB%A8%EB%B2%A4%EC%85%98%EC%9B%A8%EB%94%A9%20%EA%B0%95%EB%A6%89">카카오맵</a>
+      <a class="map-btn" target="_blank" href="https://map.naver.com/p/search/%EC%84%B8%EC%9D%B8%ED%8A%B8%EC%BB%A8%EB%B2%A4%EC%85%98%EC%9B%A8%EB%94%A9%20%EA%B0%95%EB%A6%89">네이버지도</a>
+      <a class="map-btn" id="copyAddrBtn" href="javascript:void(0)">주소 복사</a>
+    </div>
+    <div class="transport-note">
+      서울·전주·묵호(동해) 등 원거리에서 오시는 분들을 위해 전세버스와 예식 전날(12/30) 숙박을 함께 준비하고 있습니다. 아래 참석 조사에서 이동·숙박 계획을 남겨주세요.
+    </div>
+  </section>
+
+  <!-- BANK -->
+  <section id="bank" style="padding-top:38px;">
+    <div class="section-eyebrow">Gift</div>
+    <div class="section-title">축하의 마음 전하기</div>
+    <p class="greeting-text" style="margin-bottom:20px;">직접 참석이 어려우신 분들을 위해 계좌번호를 안내드립니다.</p>
+
+    <div class="bank-card">
+      <div class="bank-head" data-target="bankA">
+        <div><div class="bank-side">신랑측 · 송병지</div><div class="bank-name">국민은행</div></div>
+        <div class="bank-toggle">계좌보기 ▾</div>
+      </div>
+      <div class="bank-detail" id="bankA">
+        <div class="bank-num-row">
+          <span class="num">국민은행 947402-00-034793</span>
+          <button class="copy-btn" data-copy="94740200034793">복사</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="bank-card">
+      <div class="bank-head" data-target="bankB">
+        <div><div class="bank-side">신부측 · 한은혜</div><div class="bank-name">농협</div></div>
+        <div class="bank-toggle">계좌보기 ▾</div>
+      </div>
+      <div class="bank-detail" id="bankB">
+        <div class="bank-num-row">
+          <span class="num">농협 302-9266-2126-91</span>
+          <button class="copy-btn" data-copy="3029266212691">복사</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp" style="padding-top:38px;">
+    <div class="section-eyebrow">RSVP</div>
+    <div class="section-title">참석 여부 전달하기</div>
+    <p class="greeting-text" style="margin-bottom:22px;">참석해 주시는 한 분 한 분 소중히 모시겠습니다. 원거리 하객분들의 교통·숙박 준비를 위해 아래 내용도 함께 알려주세요.</p>
+
+    <form id="rsvpForm">
+      <div class="field">
+        <label class="required">참석 여부</label>
+        <div class="seg" id="segAttendance">
+          <button type="button" data-value="참석" class="active">참석</button>
+          <button type="button" data-value="불참">불참석</button>
+        </div>
+      </div>
+
+      <div id="attendanceExtra">
+        <div class="field">
+          <label class="required">하객 구분</label>
+          <div class="seg" id="segSide">
+            <button type="button" data-value="신랑측">신랑측 하객</button>
+            <button type="button" data-value="신부측">신부측 하객</button>
+          </div>
+        </div>
+
+        <div class="field"><label class="required" for="rsvp_name">성함</label><input id="rsvp_name" type="text" placeholder="대표자 성함" /></div>
+        <div class="field"><label class="required" for="rsvp_tel">연락처</label><input id="rsvp_tel" type="text" placeholder="010-0000-0000" /></div>
+
+        <div class="field">
+          <label for="joiners_count">본인 외 동행인원</label>
+          <select id="joiners_count">
+            <option value="0">동행인 없음</option>
+            <option>1명</option><option>2명</option><option>3명</option><option>4명</option><option>5명 이상</option>
+          </select>
+        </div>
+        <div class="field"><label for="joiners">동행인 성함 (선택)</label><input id="joiners" type="text" placeholder="예: 김민준, 이서연" /></div>
+
+        <div class="subblock">
+          <div class="subblock-title">교통 · 숙박 계획 (버스·숙소 준비용)</div>
+
+          <div class="field"><label class="required" for="departure_region">주 출발 권역</label>
+            <select id="departure_region">
+              <option value="">선택해 주세요</option>
+              <option>서울</option><option>경기</option><option>인천</option>
+              <option>전주</option><option>전북 기타</option>
+              <option value="묵호/동해">묵호/동해</option>
+              <option>강릉/강원(기타)</option><option>기타</option>
+            </select>
+          </div>
+
+          <div class="field"><label class="required" for="departure_date_type">출발 예정일</label>
+            <select id="departure_date_type">
+              <option value="">선택해 주세요</option>
+              <option>12월 31일(예식 당일) 출발</option>
+              <option>12월 30일(예식 전날) 출발</option>
+              <option>미정</option>
+            </select>
+          </div>
+
+          <div class="field"><label for="transport_type">이동 수단</label>
+            <select id="transport_type">
+              <option value="">선택해 주세요</option>
+              <option>단체버스 이용 희망</option><option>자가용</option>
+              <option>대중교통(고속버스/기차)</option><option>미정</option>
+            </select>
+          </div>
+
+          <div class="field"><label for="bus_need">전세버스 탑승 희망 여부</label>
+            <select id="bus_need">
+              <option value="">선택해 주세요</option>
+              <option>희망</option><option>비희망</option><option>미정</option>
+            </select>
+          </div>
+          <div id="busExtra" class="hidden">
+            <div class="field"><label for="bus_region">버스 탑승 희망 권역</label>
+              <select id="bus_region">
+                <option value="">선택해 주세요</option>
+                <option>서울권</option><option>전주권</option>
+                <option value="묵호/동해권">묵호/동해권</option>
+                <option>기타</option><option>미정</option>
+              </select>
+            </div>
+            <div class="field"><label for="bus_time">희망 출발 시간대</label>
+              <select id="bus_time">
+                <option value="">선택해 주세요</option>
+                <option>12/31 이른 오전</option><option>12/31 오전</option>
+                <option>12/30 오후</option><option>12/30 저녁</option><option>미정</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field"><label class="required" for="stay_need">12월 30일(수, 예식 전날) 강릉 도착·숙박 필요 여부</label>
+            <select id="stay_need">
+              <option value="">선택해 주세요</option>
+              <option>필요</option><option>불필요</option><option>미정</option>
+            </select>
+            <p class="hint">12월 30일(수)에 강릉에 도착해 하루 주무실 계획이면 <strong>'필요'</strong>를 선택해 주세요. 숙박시설 제공 여부 결정에 활용됩니다.</p>
+          </div>
+
+          <div id="stayExtra" class="hidden">
+            <div class="field"><label for="stay_date">숙박 희망 일자</label>
+              <select id="stay_date">
+                <option value="">선택해 주세요</option>
+                <option>12월 30일(전날) 1박</option><option>12월 31일(당일) 1박</option>
+                <option>2박 이상</option><option>미정</option>
+              </select>
+            </div>
+            <div class="field"><label for="arrival_time">강릉 도착 예정 시간대</label>
+              <select id="arrival_time">
+                <option value="">선택해 주세요</option>
+                <option>12/30 오전</option><option>12/30 오후</option>
+                <option>12/30 저녁</option><option>12/30 늦은 밤</option><option>미정</option>
+              </select>
+            </div>
+            <div class="field"><label for="stay_people">숙박 인원</label>
+              <select id="stay_people">
+                <option value="">선택해 주세요</option>
+                <option>1인</option><option>2인</option><option>3인</option><option>4인 이상</option>
+              </select>
+            </div>
+            <div class="field"><label for="stay_with">같은 숙소를 희망하는 동행 (선택)</label><input id="stay_with" type="text" placeholder="예: 부모님, ○○가족" /></div>
+          </div>
+        </div>
+
+        <div class="field" style="margin-top:16px;"><label for="special_note">전달하고 싶은 말씀 (선택)</label><textarea id="special_note" placeholder="특이사항이나 전하고 싶은 말씀을 남겨주세요"></textarea></div>
+      </div>
+
+      <label class="chk" style="margin-top:4px;">
+        <input type="checkbox" id="agreeChk" checked />
+        참석 확인을 위한 개인정보(성함, 연락처, 동행인 성함) 수집 및 이용에 동의합니다. 보유 기간: 예식 종료 후 파기.
+      </label>
+
+      <button type="submit" class="submit-btn" id="submitBtn">참석 의사 전달하기</button>
+      <div id="formMsg"></div>
+    </form>
+  </section>
+
+  <footer>
+    <div class="thanks">감사합니다</div>
+    귀한 걸음 해주시는 모든 분들을 정성으로 모시겠습니다.
+  </footer>
+
+</div>
+
+<script>
+  /* ====== Supabase 연결 정보 (직접 입력) ====== */
+  const SUPABASE_URL = "https://YOUR_PROJECT.supabase.co";
+  const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+
+  /* ====== D-DAY ====== */
+  (function(){
+    const wedding = new Date("2026-12-31T11:30:00+09:00");
+    const now = new Date();
+    const diff = Math.ceil((wedding - now) / (1000*60*60*24));
+    document.getElementById('ddayText').textContent = diff >= 0 ? ("예식까지 D-" + diff) : "결혼식이 진행되었습니다";
+  })();
+
+  /* ====== GALLERY ====== */
+  const photoHashes = [
+    "da36b6c9ad2079aa36477219e55b1d12","d0d053a7cf0d80d83bdbfb1925b1d39a","0296ee54c39e187c48f4ce565f807777",
+    "ca483d47a5d1df30b9e50c6b835d4a24","2ec69de40052bb25c356c74013c44742","df88ca351ce9aa06123aca6ffeab6139",
+    "222142e48d07328fa3078eec19ca9108","303b5427e7fa7af7bf13028fd4c53dac","878c9add3f5c95e244da951f993f270d",
+    "f57d11b98f9090aa911fa252fdc0d17b","80b8691fad271a4c746e27cc8577d7ff","379d369ba6c678a249d3e37c053b447a",
+    "574a988650fdeebd8c16a9a93b29342d","1dd8b5393ffc88fd94019f7deeaadc55","80bf72fbb560fdfdfc10186759d38109",
+    "33a0ef7523c726e83be2c215fe92e9b3","178fc5388e8b9326ac753671bffa5312","f48ed1209d8d639843ae5da9209ab526"
+  ];
+  const thmUrl = h => `https://mcard2.bojagicard.com/thm/?w=400&h=400&zc=t&src=/ecard/photo/2/2oxco1w3/${h}.jpg`;
+  const fullUrl = h => `https://mcard2.bojagicard.com/ecard/photo/2/2oxco1w3/${h}.jpg`;
+
+  const grid = document.getElementById('galleryGrid');
+  photoHashes.forEach((h, i) => {
+    const img = document.createElement('img');
+    img.src = thmUrl(h);
+    img.loading = 'lazy';
+    img.alt = '웨딩 스냅 ' + (i+1);
+    img.addEventListener('click', () => openLightbox(i));
+    grid.appendChild(img);
+  });
+
+  let lbIndex = 0;
+  const lightbox = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  function openLightbox(i){
+    lbIndex = i;
+    lbImg.src = fullUrl(photoHashes[lbIndex]);
+    lightbox.classList.add('open');
+  }
+  document.getElementById('lbClose').addEventListener('click', () => lightbox.classList.remove('open'));
+  document.getElementById('lbPrev').addEventListener('click', () => { lbIndex = (lbIndex - 1 + photoHashes.length) % photoHashes.length; lbImg.src = fullUrl(photoHashes[lbIndex]); });
+  document.getElementById('lbNext').addEventListener('click', () => { lbIndex = (lbIndex + 1) % photoHashes.length; lbImg.src = fullUrl(photoHashes[lbIndex]); });
+
+  /* ====== BANK TOGGLE / COPY ====== */
+  document.querySelectorAll('.bank-head').forEach(h => {
+    h.addEventListener('click', () => {
+      document.getElementById(h.dataset.target).classList.toggle('open');
+    });
+  });
+  document.querySelectorAll('.copy-btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      navigator.clipboard.writeText(btn.dataset.copy).then(() => {
+        btn.textContent = '복사됨';
+        btn.classList.add('copied');
+        setTimeout(() => { btn.textContent = '복사'; btn.classList.remove('copied'); }, 1500);
+      });
+    });
+  });
+  document.getElementById('copyAddrBtn').addEventListener('click', () => {
+    navigator.clipboard.writeText('강원특별자치도 강릉시 공항길127번길 19');
+    const el = document.getElementById('copyAddrBtn');
+    const orig = el.textContent;
+    el.textContent = '복사됨';
+    setTimeout(() => el.textContent = orig, 1500);
+  });
+
+  /* ====== RSVP FORM LOGIC ====== */
+  const attendanceExtra = document.getElementById('attendanceExtra');
+  let attendanceValue = '참석';
+  document.querySelectorAll('#segAttendance button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#segAttendance button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      attendanceValue = btn.dataset.value;
+      attendanceExtra.classList.toggle('hidden', attendanceValue === '불참');
+    });
+  });
+
+  let sideValue = '';
+  document.querySelectorAll('#segSide button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#segSide button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      sideValue = btn.dataset.value;
+    });
+  });
+
+  const busNeed = document.getElementById('bus_need');
+  const busExtra = document.getElementById('busExtra');
+  busNeed.addEventListener('change', () => busExtra.classList.toggle('hidden', busNeed.value !== '희망'));
+
+  const stayNeed = document.getElementById('stay_need');
+  const stayExtra = document.getElementById('stayExtra');
+  function toggleStayExtra(){ stayExtra.classList.toggle('hidden', stayNeed.value !== '필요'); }
+  stayNeed.addEventListener('change', toggleStayExtra);
+
+  const departureDateType = document.getElementById('departure_date_type');
+  function suggestStayNeed(){
+    if (departureDateType.value === '12월 30일(예식 전날) 출발' && !stayNeed.value) {
+      stayNeed.value = '필요';
+      toggleStayExtra();
+      showToast("전날 출발을 선택하셔서 숙박 필요 여부를 '필요'로 표시했어요. 다르면 변경해 주세요.");
+    }
+  }
+  departureDateType.addEventListener('change', suggestStayNeed);
+
+  function showToast(msg){
+    const m = document.getElementById('formMsg');
+    m.textContent = msg;
+    m.style.color = 'var(--pine-dim)';
+    setTimeout(() => { if (m.textContent === msg) m.textContent=''; }, 4000);
+  }
+
+  document.getElementById('rsvpForm').addEventListener('submit', async function(e){
+    e.preventDefault();
+    const msg = document.getElementById('formMsg');
+    const btn = document.getElementById('submitBtn');
+
+    if (attendanceValue === '참석') {
+      if (!sideValue) { msg.style.color = 'var(--ember)'; msg.textContent = '하객 구분을 선택해 주세요.'; return; }
+      if (!document.getElementById('rsvp_name').value.trim()) { msg.style.color = 'var(--ember)'; msg.textContent = '성함을 입력해 주세요.'; return; }
+      if (!document.getElementById('rsvp_tel').value.trim()) { msg.style.color = 'var(--ember)'; msg.textContent = '연락처를 입력해 주세요.'; return; }
+      if (!document.getElementById('departure_region').value) { msg.style.color = 'var(--ember)'; msg.textContent = '주 출발 권역을 선택해 주세요.'; return; }
+      if (!departureDateType.value) { msg.style.color = 'var(--ember)'; msg.textContent = '출발 예정일을 선택해 주세요.'; return; }
+      if (!stayNeed.value) { msg.style.color = 'var(--ember)'; msg.textContent = '숙박 필요 여부를 선택해 주세요.'; return; }
+    }
+    if (!document.getElementById('agreeChk').checked) { msg.style.color = 'var(--ember)'; msg.textContent = '개인정보 수집 및 이용에 동의해 주세요.'; return; }
+
+    const payload = {
+      attendance: attendanceValue,
+      side: attendanceValue === '불참' ? null : sideValue,
+      name: document.getElementById('rsvp_name').value.trim(),
+      phone: document.getElementById('rsvp_tel').value.trim(),
+      joiners_count: attendanceValue === '불참' ? null : document.getElementById('joiners_count').value,
+      joiners: attendanceValue === '불참' ? null : document.getElementById('joiners').value.trim(),
+      departure_region: attendanceValue === '불참' ? null : document.getElementById('departure_region').value,
+      departure_date_type: attendanceValue === '불참' ? null : departureDateType.value,
+      transport_type: attendanceValue === '불참' ? null : document.getElementById('transport_type').value,
+      bus_need: attendanceValue === '불참' ? null : busNeed.value,
+      bus_region: attendanceValue === '불참' ? null : document.getElementById('bus_region').value,
+      bus_time: attendanceValue === '불참' ? null : document.getElementById('bus_time').value,
+      stay_need: attendanceValue === '불참' ? null : stayNeed.value,
+      stay_date: attendanceValue === '불참' ? null : document.getElementById('stay_date').value,
+      arrival_time: attendanceValue === '불참' ? null : document.getElementById('arrival_time').value,
+      stay_people: attendanceValue === '불참' ? null : document.getElementById('stay_people').value,
+      stay_with: attendanceValue === '불참' ? null : document.getElementById('stay_with').value.trim(),
+      special_note: attendanceValue === '불참' ? null : document.getElementById('special_note').value.trim(),
+      created_at_client: new Date().toISOString()
+    };
+
+    btn.disabled = true;
+    msg.style.color = 'var(--pine-dim)';
+    msg.textContent = '전달 중입니다...';
+
+    try {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/wedding_responses`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'apikey': SUPABASE_ANON_KEY,
+          'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
+          'Prefer': 'return=minimal'
+        },
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) throw new Error('전송 실패');
+      msg.style.color = 'var(--pine)';
+      msg.textContent = '참석 의사가 전달되었습니다. 감사합니다.';
+      this.reset();
+      attendanceExtra.classList.remove('hidden');
+      busExtra.classList.add('hidden');
+      stayExtra.classList.add('hidden');
+    } catch (err) {
+      msg.style.color = 'var(--ember)';
+      msg.textContent = '전송 중 문제가 발생했어요. 잠시 후 다시 시도해 주세요.';
+    } finally {
+      btn.disabled = false;
+    }
+  });
+</script>
+</body>
+</html>
